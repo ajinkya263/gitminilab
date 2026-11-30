@@ -1,0 +1,4 @@
+myclass.h
+
+*.txt
+# using *.txt removes all files with the .txt file type
