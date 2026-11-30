@@ -10,4 +10,4 @@ int main () {
   cout << a.getX() << endl;
 }    
 
-// change to hello.cpp
+// change to hello.
