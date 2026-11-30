@@ -10,6 +10,7 @@ int main () {
   cout << a.getX() << endl;
 }    
 
-// change to hello.cpp
+//change to hello.cpp
 
-// second change to hello.cpp
+//second change to hello.cpp
+
